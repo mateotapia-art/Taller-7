@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #11998e, #38ef7d, #b8e736);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #1a1a2e;
+}
+
+header h1 span {
+    font-weight: 400;
+}
+
+header p {
+    color: #1a1a2e;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.filtros {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 20px;
+    flex-wrap: wrap;
+}
+
+.filtros input {
+    padding: 10px 15px;
+    width: 350px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: #16213e;
+    color: #e0e0e0;
+    font-size: 14px;
+}
+
+.filtros input::placeholder {
+    color: #888;
+}
+
+.filtros select {
+    padding: 10px 15px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: #16213e;
+    color: #e0e0e0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filtros button {
+    padding: 10px 25px;
+    background-color: #b8e736;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filtros button:hover {
+    background-color: #a0d020;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.grid-personajes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: #16213e;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #2a2a4a;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta-info {
+    padding: 15px;
+}
+
+.tarjeta-info h3 {
+    color: #b8e736;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.tarjeta-info p {
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #ccc;
+}
+
+.tarjeta-info p strong {
+    color: #e0e0e0;
+}
+
+.btn-detalle {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 15px;
+    background-color: #b8e736;
+    color: #1a1a2e;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.btn-detalle:hover {
+    background-color: #a0d020;
+}
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 20px;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    border: 1px solid #e0e0e0;
+}
+
+.btn-volver:hover {
+    background-color: #16213e;
+}
+
+.info-personaje {
+    background-color: #16213e;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    border: 1px solid #2a2a4a;
+    margin-bottom: 30px;
+}
+
+.info-personaje img {
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.datos-personaje {
+    flex: 1;
+}
+
+.datos-personaje h2 {
+    color: #b8e736;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.grid-datos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.dato-item {
+    background-color: #1a1a2e;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #2a2a4a;
+}
+
+.dato-item span {
+    display: block;
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 3px;
+}
+
+.dato-item strong {
+    font-size: 15px;
+    color: #e0e0e0;
+}
+
+.seccion-episodios h3 {
+    color: #b8e736;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.grid-episodios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.episodio-card {
+    background-color: #16213e;
+    border: 1px solid #2a2a4a;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.episodio-card h4 {
+    color: #17bebb;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.episodio-card p {
+    font-size: 13px;
+    color: #ccc;
+    margin-bottom: 3px;
+}
+
+.episodio-card p strong {
+    color: #e0e0e0;
+}
+
+.paginacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 20px;
+}
+
+.paginacion button {
+    padding: 10px 22px;
+    background-color: #b8e736;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.paginacion button:hover:not(:disabled) {
+    background-color: #a0d020;
+}
+
+.paginacion button:disabled {
+    background-color: #444;
+    color: #888;
+    cursor: default;
+}
+
+.paginacion span {
+    font-size: 15px;
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .grid-personajes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .grid-episodios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .info-personaje {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-personajes {
+        grid-template-columns: 1fr;
+    }
+    .grid-episodios {
+        grid-template-columns: 1fr;
+    }
+}
